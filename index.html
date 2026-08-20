@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satendra Pathre | Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #060913; color: #e2e8f0; overflow-x: hidden; }
+        .gradient-text { background: linear-gradient(135deg, #38bdf8, #1d4ed8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .theme-card { background: rgba(13, 20, 38, 0.8); border: 1px solid rgba(56, 189, 248, 0.1); backdrop-filter: blur(10px); transition: all 0.3s ease; }
+        .theme-card:hover { border-color: #38bdf8; box-shadow: 0 0 20px rgba(56, 189, 248, 0.2); transform: translateY(-5px); }
+        
+        /* 🔵 प्रोफाइल सर्कल होवर एनिमेशन */
+        .profile-circle-container {
+            transition: all 0.4s ease;
+        }
+        .profile-circle-container:hover {
+            transform: scale(1.05) rotate(2deg);
+            box-shadow: 0 0 35px rgba(56, 189, 248, 0.6);
+            border-color: #38bdf8;
+        }
+
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -4px; left: 0; background-color: #38bdf8; box-shadow: 0 0 8px #38bdf8; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .bg-overlay { position: relative; }
+        .bg-overlay::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(6,9,19,0.95) 0%, rgba(6,9,19,0.75) 50%, rgba(6,9,19,0.95) 100%); z-index: 1; }
+        .bg-content { position: relative; z-index: 2; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#060913]/90 backdrop-blur-md border-b border-gray-900 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="font-['Orbitron'] text-xl font-bold tracking-wider text-white">SP <span class="gradient-text">PORTFOLIO</span></a>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#home" class="nav-link text-white">Home</a>
+                <a href="#about" class="nav-link text-gray-400 hover:text-white">About</a>
+                <a href="#education" class="nav-link text-gray-400 hover:text-white">Education</a>
+                <a href="#skills" class="nav-link text-gray-400 hover:text-white">Skills</a>
+                <a href="#experience" class="nav-link text-gray-400 hover:text-white">Experience</a>
+                <a href="#projects" class="nav-link text-gray-400 hover:text-white">Projects</a>
+                <a href="#contact" class="nav-link text-gray-400 hover:text-white">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-24 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12 w-full">
+            <div class="flex-1 text-center md:text-left order-2 md:order-1">
+                <h2 class="text-gray-500 font-['Orbitron'] tracking-widest text-xs mb-2">WELCOME TO MY WORLD</h2>
+                <h1 class="text-4xl md:text-5xl font-bold mb-4 text-white">Hi, I'm <span class="gradient-text">Satendra Pathre</span></h1>
+                <div class="h-8 mb-6 flex items-center justify-center md:justify-start">
+                    <span id="typewriter" class="text-[#38bdf8] font-['Orbitron'] font-medium text-lg md:text-xl"></span>
+                    <span class="animate-pulse text-[#38bdf8] font-bold text-xl ml-1">|</span>
+                </div>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-8">
+                    <a href="#contact" class="px-6 py-3 rounded-full font-medium border border-[#38bdf8] text-[#38bdf8] hover:bg-[#38bdf8] hover:text-black transition-all duration-300 shadow-[0_0_15px_rgba(56,189,248,0.2)]">Get In Touch</a>
+                    <a href="#projects" class="px-6 py-3 rounded-full font-medium border border-[#1d4ed8] text-[#38bdf8] hover:bg-[#1d4ed8] hover:text-white transition-all duration-300">View Projects</a>
+                </div>
+                <div class="flex justify-center md:justify-start space-x-5 text-xl">
+                    <a href="https://linkedin.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-facebook"></i></a>
+                    <a href="https://github.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-github"></i></a>
+                    <a href="mailto:pathresatendra8@gmail.com" class="text-gray-400 hover:text-[#38bdf8]"><i class="fas fa-envelope"></i></a>
+                    <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="flex-1 flex justify-center order-1 md:order-2">
+                <!-- 🔵 फोटो का नया एनिमेटेड होवर सर्कल कंटेनर - Updated photo filename to mypic.jpg -->
+                <div class="profile-circle-container w-64 h-64 md:w-80 md:h-80 rounded-full p-1 bg-gradient-to-r from-[#38bdf8] to-[#1d4ed8] shadow-[0_0_20px_rgba(56,189,248,0.35)] cursor-pointer">
+                    <img src="mypic.jpg" alt="Profile" class="w-full h-full object-cover rounded-full bg-[#0d1426]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-20 px-6 bg-[#090e1a]">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-8">ABOUT <span class="gradient-text">ME</span></h2>
+            <p class="text-gray-300 leading-relaxed text-base md:text-lg text-justify md:text-center max-w-3xl mx-auto px-4">
+                Greetings! I am a dedicated professional holding a strong analytical frame of mind combined with field expertise in Logistics and Operations Management. Currently pivoting dynamically into the domain of Data Automation & Analysis, I master data architectures to optimize pipeline workflows, automate repetitive tasks, and present business intelligence clearly. I aim to blend my operation assistant wisdom with modern statistical computations to add immediate quality and strategic value to enterprise workflows.
+            </p>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="py-20 px-6 bg-overlay bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=1470&auto=format&fit=crop');">
+        <div class="max-w-4xl mx-auto bg-content">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-12">EDU<span class="gradient-text">CATION</span></h2>
+            <div class="relative border-l-2 border-[#38bdf8] ml-4 md:ml-16 space-y-12">
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#38bdf8] shadow-[0_0_8px_#38bdf8]"></div>
+                    <span class="text-[#38bdf8] font-['Orbitron'] text-sm font-bold">2019 - 2023</span>
+                    <h3 class="text-xl font-semibold text-white mt-1">Bachelor of Technology in Mechanical Engineering</h3>
+                    <p class="text-gray-400">JS Institute of Management / JS University</p>
+                </div>
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#38bdf8] shadow-[0_0_8px_#38bdf8]"></div>
+                    <span class="text-[#38bdf8] font-['Orbitron'] text-sm font-bold">2017</span>
+                    <h3 class="text-xl font-semibold text-white mt-1">Intermediate</h3>
+                    <p class="text-gray-400">State Board</p>
+                </div>
+                <div class="relative pl-8">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#38bdf8] shadow-[0_0_8px_#38bdf8]"></div>
+                    <span class="text-[#38bdf8] font-['Orbitron'] text-sm font-bold">2015</span>
+                    <h3 class="text-xl font-semibold text-white mt-1">Matriculation</h3>
+                    <p class="text-gray-400">State Board</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="py-20 px-6 bg-[#060913]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-12">MY <span class="gradient-text">SKILLS</span></h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/color/96/microsoft-excel-2019.png" alt="Excel" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Excel</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/external-juicy-fish-lineal-color-juicy-fish/96/external-sql-coding-and-development-juicy-fish-lineal-color-juicy-fish.png" alt="SQLite" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">SQLite</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/color/96/python--v1.png" alt="Python" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Python</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/color/96/numpy.png" alt="NumPy" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">NumPy</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/external-flaticons-flat-flat-icons/64/external-statistics-analytics-flaticons-flat-flat-icons-2.png" alt="Stats" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Statistics</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/external-justicon-flat-justicon/64/external-analysis-responsive-web-design-justicon-flat-justicon.png" alt="Matplotlib" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Matplotlib</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/external-icongeek26-linear-colour-icongeek26/64/external-chart-graphs-and-charts-icongeek26-linear-colour-icongeek26-2.png" alt="Seaborn" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Seaborn</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/color/96/data-configuration.png" alt="PQ" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Power Query</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/fluency/96/formula.png" alt="DAX" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">DAX</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center"><img src="https://img.icons8.com/color/96/power-bi.png" alt="PBI" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Power BI</h4></div>
+                <div class="theme-card rounded-xl p-6 text-center col-span-2 sm:col-span-1"><img src="https://img.icons8.com/fluency/96/dashboard.png" alt="Dashboard" class="w-12 h-12 mx-auto mb-3"><h4 class="font-medium text-sm text-white">Dashboard & Report</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="py-20 px-6 bg-overlay bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1470&auto=format&fit=crop');">
+        <div class="max-w-5xl mx-auto bg-content">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-12">WORK <span class="gradient-text">EXPERIENCE</span></h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="theme-card rounded-xl p-8 border-l-4 border-l-[#38bdf8]">
+                    <span class="text-xs font-['Orbitron'] font-bold text-[#38bdf8]">DEC 2023 - NOV 2024</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Operation Assistant</h3>
+                    <h4 class="text-sm font-medium text-[#38bdf8] mb-4">Overseas Logistics Pvt. Ltd., New Delhi</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Worked actively within the Air Export Department managing ground and operational scheduling. Ensured streamlined coordination of cargo shipments.</p>
+                </div>
+                <div class="theme-card rounded-xl p-8 border-l-4 border-l-[#1d4ed8]">
+                    <span class="text-xs font-['Orbitron'] font-bold text-[#38bdf8]">DEC 2024 - NOV 2025</span>
+                    <h3 class="text-xl font-bold text-white mt-1">Operation Assistant</h3>
+                    <h4 class="text-sm font-medium text-[#1d4ed8] mb-4">Committed Cargo Care Ltd., New Delhi</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">Specialized in preparing custom documentation in the Air Export division. Formulated and verified legal clearances.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="py-20 px-6 bg-[#090e1a]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-12">FEATURED <span class="gradient-text">PROJECTS</span></h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="theme-card rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=600&auto=format&fit=crop');"></div>
+                    <div class="p-6"><h3 class="text-xl font-bold text-white mb-2">HR Management Dashboard</h3><p class="text-gray-400 text-sm">An automated system mapping attrition rates and resource tracking.</p></div>
+                </div>
+                <div class="theme-card rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=600&auto=format&fit=crop');"></div>
+                    <div class="p-6"><h3 class="text-xl font-bold text-white mb-2">Financial Analysis Portfolio</h3><p class="text-gray-400 text-sm">An analytical data module breaking down trend parameters and fiscal metrics.</p></div>
+                </div>
+                <div class="theme-card rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=600&auto=format&fit=crop');"></div>
+                    <div class="p-6"><h3 class="text-xl font-bold text-white mb-2">Logistics Shipments Performance</h3><p class="text-gray-400 text-sm">Direct operational intelligence tracking shipment timelines and processing lags.</p></div>
+                </div>
+                <div class="theme-card rounded-xl overflow-hidden group">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1526367790999-015078648679?q=80&w=600&auto=format&fit=crop');"></div>
+                    <div class="p-6"><h3 class="text-xl font-bold text-white mb-2">Blinkit Delivery Metrics</h3><p class="text-gray-400 text-sm">Hyperlocal delivery architecture processing system turnaround metrics.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 px-6 bg-[#090e1a] border-t border-gray-900">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold font-['Orbitron'] text-center mb-12">GET IN <span class="gradient-text">TOUCH</span></h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-6 flex flex-col justify-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Contact Information</h3>
+                        <p class="text-gray-400">Feel free to reach out to discuss data automation projects or operations.</p>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-[#0d1426] border border-[#38bdf8] flex items-center justify-center text-[#38bdf8]"><i class="fas fa-phone-alt"></i></div>
+                            <div><h4 class="text-xs text-gray-400">CALL ME</h4><p class="text-white font-medium">+91 7060775739</p></div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-lg bg-[#0d1426] border border-[#1d4ed8] flex items-center justify-center text-[#38bdf8]"><i class="fas fa-envelope"></i></div>
+                            <div><h4 class="text-xs text-gray-400">EMAIL ME</h4><p class="text-white font-medium">pathresatendra8@gmail.com</p></div>
+                        </div>
+                    </div>
+                    <div class="pt-4">
+                        <h4 class="text-xs text-gray-400 mb-3">CONNECT WITH ME</h4>
+                        <div class="flex space-x-4 text-xl">
+                            <a href="https://linkedin.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://facebook.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://github.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-github"></i></a>
+                            <a href="mailto:pathresatendra8@gmail.com" class="text-gray-400 hover:text-[#38bdf8]"><i class="fas fa-envelope"></i></a>
+                            <a href="https://twitter.com" target="_blank" class="text-gray-400 hover:text-[#38bdf8]"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="neon-card rounded-xl p-8">
+                    <form class="space-y-4" onsubmit="event.preventDefault();">
+                        <div><label class="block text-xs text-gray-400 mb-2">Name</label><input type="text" class="w-full bg-[#0d1426] border border-gray-800 rounded-lg px-4 py-2 text-white focus:border-[#38bdf8] outline-none" placeholder="Your Name"></div>
+                        <div><label class="block text-xs text-gray-400 mb-2">Email</label><input type="email" class="w-full bg-[#0d1426] border border-gray-800 rounded-lg px-4 py-2 text-white focus:border-[#38bdf8] outline-none" placeholder="Your Email"></div>
+                        <div><label class="block text-xs text-gray-400 mb-2">Message</label><textarea rows="3" class="w-full bg-[#0d1426] border border-gray-800 rounded-lg px-4 py-2 text-white focus:border-[#38bdf8] outline-none" placeholder="Your Message"></textarea></div>
+                        <button type="submit" class="w-full py-3 rounded-lg bg-gradient-to-r from-[#38bdf8] to-[#1d4ed8] text-black font-bold font-['Orbitron'] cursor-pointer">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- 4 Columns Corporate Genuine Text Grid Restored -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-20 border-t border-gray-900 mt-16 text-sm">
+                <div>
+                    <h5 class="font-bold text-white mb-3">Data Strategies</h5>
+                    <p class="text-gray-500 text-xs leading-relaxed">Executing predictive metrics analysis to map enterprise trends across corporate distribution pipelines securely.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-3">Workflow Automation</h5>
+                    <p class="text-gray-500 text-xs leading-relaxed">Transitioning labor-heavy monitoring into robust procedural scripts reducing runtime operational lag completely.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-3">Logistics Framework</h5>
+                    <p class="text-gray-500 text-xs leading-relaxed">Deploying structured compliance guidelines and custom document protocols for frictionless export operations.</p>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-3">Enterprise Standards</h5>
+                    <p class="text-gray-500 text-xs leading-relaxed">Committed to rigorous engineering methods and statistical precision to deliver transparent business growth indicators.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#060913] border-t border-gray-900 py-6 text-center text-xs text-gray-500 font-['Orbitron'] tracking-wider">
+        <p>&copy; 2026 SATENDRA PATHRE. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        const words = ["Data Automation Specialist", "Data Analyst Professional", "Operation Assistant"];
+        let i = 0, timer;
+        function typingEffect() {
+            let word = words[i].split("");
+            var loopTyping = function() {
+                if (word.length > 0) { document.getElementById('typewriter').innerHTML += word.shift(); }
+                else { setTimeout(deletingEffect, 2000); return false; }
+                timer = setTimeout(loopTyping, 80);
+            };
+            loopTyping();
+        }
+        function deletingEffect() {
+            let word = words[i];
+            var loopDeleting = function() {
+                if (word.length > 0) { word = word.substring(0, word.length - 1); document.getElementById('typewriter').innerHTML = word; }
+                else { i = (i + 1) % words.length; setTimeout(typingEffect, 400); return false; }
+                timer = setTimeout(loopDeleting, 40);
+            };
+            loopDeleting();
+        }
+        document.addEventListener("DOMContentLoaded", function() { typingEffect(); });
+    </script>
+</body>
+</html>
